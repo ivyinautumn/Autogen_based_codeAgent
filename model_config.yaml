@@ -1,0 +1,46 @@
+# 百炼大模型 (Bailian/DashScope) Configuration for AutoGen Multi-Agent System
+# This configuration uses 百炼大模型 as the default model provider
+
+provider: autogen_ext.models.openai.OpenAIChatCompletionClient
+config:
+  model: qwen-max
+  api_key: your-api-key-here
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  model_info:
+    vision: false
+    function_calling: true
+    json_output: true
+    family: "qwen"
+    structured_output: true
+    multiple_system_messages: true
+
+# Alternative configurations (uncomment to use)
+
+# For faster responses with 百炼大模型 Turbo
+# provider: autogen_ext.models.openai.OpenAIChatCompletionClient
+# config:
+#   model: qwen-turbo
+#   api_key: ${BAILIAN_API_KEY}
+#   base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+#   model_info:
+#     vision: false
+#     function_calling: true
+#     json_output: true
+#     family: "qwen"
+#     structured_output: true
+#     multiple_system_messages: true
+
+# For OpenAI GPT-4 (alternative)
+# provider: autogen_ext.models.openai.OpenAIChatCompletionClient
+# config:
+#   model: gpt-4o
+#   api_key: ${OPENAI_API_KEY}
+
+# For Azure OpenAI (alternative)
+# provider: autogen_ext.models.openai.AzureOpenAIChatCompletionClient
+# config:
+#   model: gpt-4o
+#   azure_endpoint: https://{your-custom-endpoint}.openai.azure.com/
+#   azure_deployment: {your-azure-deployment}
+#   api_version: {your-api-version}
+#   api_key: ${AZURE_OPENAI_API_KEY}

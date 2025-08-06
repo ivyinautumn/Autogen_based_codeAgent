@@ -1,0 +1,81 @@
+# AutoGen Multi-Agent Code Generation and Quality Analysis System
+# 修复版本兼容性问题的依赖文件
+
+# Core AutoGen and AI Framework
+autogen-agentchat>=0.4.0
+autogen-ext[openai]>=0.4.0
+
+# Web Interface Framework
+chainlit>=1.1.0
+
+# Data Validation and Settings
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Configuration Management
+pyyaml>=6.0.0
+
+# Code Analysis Tools
+pylint>=3.0.0
+flake8>=6.0.0
+bandit>=1.7.0
+radon>=6.0.0
+
+# Code Formatting Tools
+black>=24.0.0
+isort>=5.12.0
+
+# Async Operations and File Handling
+aiofiles>=23.0.0
+
+# HTTP Client for Model APIs
+httpx>=0.25.0
+requests>=2.31.0
+
+# Additional Utility Libraries
+typing-extensions>=4.8.0
+
+# Development and Testing (Optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+mypy>=1.5.0
+ruff>=0.1.0
+
+# Security and Cryptography (for secure operations)
+cryptography>=41.0.0
+
+# JSON and Data Processing
+# orjson>=3.9.0  # 注释掉可能有兼容性问题的包
+
+# Logging and Monitoring
+structlog>=23.0.0
+
+# Memory Management and Performance
+psutil>=5.9.0
+
+# Database Support (if needed for session management)
+sqlalchemy>=2.0.0
+sqlite-utils>=3.30.0
+
+# Additional Python Tools
+setuptools>=68.0.0
+wheel>=0.41.0
+
+# Model Provider Dependencies
+# For 百炼大模型 (Bailian/DashScope)
+dashscope>=1.17.0
+
+# Alternative Model Providers (Optional)
+# openai>=1.30.0  # 注释掉，避免版本冲突
+# anthropic>=0.25.0  # 注释掉，避免版本冲突
+
+# Performance Monitoring (Optional)
+# opentelemetry-api>=1.20.0  # 注释掉，简化依赖
+# opentelemetry-sdk>=1.20.0  # 注释掉，简化依赖
+
+# Error Tracking (Optional)
+# sentry-sdk>=1.40.0  # 注释掉，简化依赖
